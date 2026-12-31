@@ -47,3 +47,11 @@ while true; do
             ;;
     esac
 done
+$Diff 2. Exit
+========================================
+[!] Invalid selection. Try again.
+========================================
+1. Select Template (e.g., Facebook, Google)
+========================================
+          Zphisher (v1.0)               
+
